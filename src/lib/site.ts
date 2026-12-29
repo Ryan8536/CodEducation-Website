@@ -1,13 +1,13 @@
 export const site = {
-  name: "CodeEducation",
+  name: "CodEducation",
   tagline: "Code. Create. Discover.",
   description:
     "A student-led coding community at FSU. Learn side by side, turn ideas into real projects, and grow your skills with a campus community that ships together.",
-  // TODO: replace with the real GroupMe invite link.
-  groupMeUrl: "#",
+  // From linktr.ee/codeducationfsu. Confirm it is still the active group.
+  groupMeUrl: "https://groupme.com/join_group/61787909/EzFld1pa",
   nextEvent: {
-    label: "Thu 5:30 PM",
-    location: "Innovation Hub @FSU",
+    label: "Date TBD",
+    location: "Location TBD",
   },
   memberCount: 80,
 };
