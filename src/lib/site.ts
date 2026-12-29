@@ -3,8 +3,7 @@ export const site = {
   tagline: "Code. Create. Discover.",
   description:
     "A student-led coding community at FSU. Learn side by side, turn ideas into real projects, and grow your skills with a campus community that ships together.",
-  // From linktr.ee/codeducationfsu. Confirm it is still the active group.
-  groupMeUrl: "https://groupme.com/join_group/61787909/EzFld1pa",
+  groupMeUrl: "https://web.groupme.com/join_group/103829534/6EYQ6XnR",
   nextEvent: {
     label: "Date TBD",
     location: "Location TBD",
