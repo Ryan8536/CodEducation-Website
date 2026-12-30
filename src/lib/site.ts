@@ -1,6 +1,6 @@
 export const site = {
   name: "CodEducation",
-  tagline: "Code. Create. Discover.",
+  tagline: "Code, Collaborate, Discover",
   description:
     "A student-led coding community at FSU. Learn side by side, turn ideas into real projects, and grow your skills with a campus community that ships together.",
   groupMeUrl: "https://web.groupme.com/join_group/103829534/6EYQ6XnR",
