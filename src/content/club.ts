@@ -4,7 +4,7 @@ import { site } from "@/lib/site";
 // Items marked `draft: true` never reach the live site. Delete the flag to publish.
 
 export const mission =
-  "Technology shapes almost every career, but most majors never teach it. CodEducation is run by students, for students, to close that gap.";
+  "CodEducation is FSU’s largest technology-based student organization. We make coding open to all students through workshops, events, and community, so they can code, collaborate, and discover.";
 
 export const whatWeDo = [
   {
