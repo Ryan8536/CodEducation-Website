@@ -1,8 +1,13 @@
 export const site = {
-  name: "CodeEducation",
-  tagline: "Code. Create. Discover.",
+  name: "CodEducation",
+  tagline: "Code, Collaborate, Discover",
   description:
-    "The student-led coding club at Florida State University. Learn next to other students and build projects together.",
+    "A student-led coding community at FSU. Learn side by side, turn ideas into real projects, and grow your skills with a campus community that ships together.",
+  groupMeUrl: "https://web.groupme.com/join_group/103829534/6EYQ6XnR",
+  nextEvent: {
+    label: "Date TBD",
+    location: "Location TBD",
+  },
   memberCount: 80,
 };
 
